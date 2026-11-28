@@ -1,0 +1,649 @@
+[
+  {
+    "id": "chulma",
+    "name": "철마",
+    "published": true,
+    "order": 1,
+    "english": "CHULMA",
+    "category": "목공 수공구",
+    "logo": "/assets/brand-chulma.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "철마",
+      "철마공업사"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "komelon",
+    "name": "코메론",
+    "published": true,
+    "order": 2,
+    "english": "KOMELON",
+    "category": "줄자·측정",
+    "logo": "/assets/brands/komelon.png",
+    "logoSource": "https://www.komelon.co.kr/img/layout/header_logo.png",
+    "aliases": [
+      "코메론"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "tajima",
+    "name": "타지마",
+    "published": true,
+    "order": 3,
+    "english": "TAJIMA",
+    "category": "측정·휴대",
+    "logo": "/assets/brand-tajima.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "타지마",
+      "tajima"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "hasegawa",
+    "name": "하세가와",
+    "published": true,
+    "order": 4,
+    "english": "HASEGAWA",
+    "category": "사다리·작업대",
+    "logo": "/assets/brand-hasegawa.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "하세가와"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "festool",
+    "name": "페스툴",
+    "published": true,
+    "order": 5,
+    "english": "FESTOOL",
+    "category": "목공·집진",
+    "logo": "/assets/brand-festool.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "페스툴"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "hultafors",
+    "name": "훌타포스",
+    "published": true,
+    "order": 6,
+    "english": "HULTAFORS",
+    "category": "측정·수공구",
+    "logo": "/assets/brand-hultafors.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "훌타포스"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "ceragrit",
+    "name": "세라그릿",
+    "published": true,
+    "order": 7,
+    "english": "CeraGrit",
+    "category": "샌딩·연마",
+    "logo": "/assets/brands/ceragrit.png",
+    "logoSource": "https://ecimg.cafe24img.com/pg1603b81472130004/ceragrit/web/upload/category/editor/2026/05/17/c7812d5daa52d373ccb83c27c961d0a6.png",
+    "aliases": [
+      "CeraGrit",
+      "세라그릿"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "makita",
+    "name": "마끼다",
+    "published": true,
+    "order": 8,
+    "english": "makita",
+    "category": "전동공구",
+    "logo": "/assets/brand-makita.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "마끼다",
+      "마키타"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "knipex",
+    "name": "크니펙스",
+    "published": true,
+    "order": 9,
+    "english": "KNIPEX",
+    "category": "플라이어·절단",
+    "logo": "/assets/brand-knipex.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "크니펙스"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "kurokin",
+    "name": "쿠로킨",
+    "published": true,
+    "order": 10,
+    "english": "KUROKIN",
+    "category": "작업 수공구",
+    "logo": "/assets/brands/kurokin.png",
+    "logoSource": "https://kurokin-tools.com/cdn/shop/files/kurokin_rogo_9071d95d-3712-4366-aace-8c7c34d011e9.png?v=1789546124",
+    "aliases": [
+      "쿠로킨",
+      "KUROKIN"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "katims",
+    "name": "카팀스",
+    "published": true,
+    "order": 11,
+    "english": "KATIMS",
+    "category": "툴 벨트·파우치",
+    "logo": "/assets/brand-katims.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "카팀스",
+      "KATIMS"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "marvel",
+    "name": "마벨",
+    "published": true,
+    "order": 12,
+    "english": "MARVEL",
+    "category": "전설·배선 공구",
+    "logo": "/assets/brands/marvel.png",
+    "logoSource": "https://www.marvelcorp.co.jp/wp-content/themes/corporate/img/common/logo.png",
+    "aliases": [
+      "마벨",
+      "MARVEL"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "bessey",
+    "name": "베세이",
+    "published": true,
+    "order": 13,
+    "english": "BESSEY",
+    "category": "클램프·고정",
+    "logo": "/assets/brand-bessey.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "베세이"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "bestmax",
+    "name": "베스트맥스",
+    "published": true,
+    "order": 14,
+    "english": "BESTMAX",
+    "category": "원형톱날",
+    "logo": "/assets/brands/bestmax-header.jpg",
+    "logoSource": "https://shinwoncorp.com/wp-content/uploads/2025/05/%EB%B3%B8%EB%AC%B801.jpg",
+    "aliases": [
+      "베스트맥스"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "motoyuki",
+    "name": "모토유키",
+    "published": true,
+    "order": 15,
+    "english": "MOTOYUKI",
+    "category": "절단·톱날",
+    "logo": "/assets/brands/motoyuki.svg",
+    "logoSource": "https://motoyuki.co.jp/cdn/shop/files/globalsaw_logo.svg?v=1734447940&width=554",
+    "aliases": [
+      "모토유키"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "stabila",
+    "name": "스타빌라",
+    "published": true,
+    "order": 16,
+    "english": "STABILA",
+    "category": "수평·측정",
+    "logo": "/assets/brand-stabila.png",
+    "logoSource": "https://worknic.co.kr/",
+    "aliases": [
+      "스타빌라"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "utoku",
+    "name": "유토쿠",
+    "published": true,
+    "order": 17,
+    "english": "UTOKU",
+    "category": "라쳇·소켓",
+    "logo": "/assets/brands/utoku.png",
+    "logoSource": "https://www.utokutools.tw/images/layout06-4/common/logo.png",
+    "aliases": [
+      "UTOKU",
+      "유토쿠"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "sb",
+    "name": "에스비",
+    "published": true,
+    "order": 18,
+    "english": "SB",
+    "category": "수평·측정",
+    "logo": "/assets/brands/sb.png",
+    "logoSource": "https://sb-tool.co.kr/image/common/logo.png",
+    "aliases": [
+      "에스비",
+      "(주)에스비"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "toolstar",
+    "name": "툴스타",
+    "published": true,
+    "order": 19,
+    "english": "TOOLSTAR",
+    "category": "작업·측정 공구",
+    "logo": "/assets/brands/toolstar.png",
+    "logoSource": "https://yes09.sangbo.co.kr/resources/brandImage/11120.png",
+    "aliases": [
+      "툴스타",
+      "TOOLSTAR"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "ips",
+    "name": "아이피에스",
+    "published": true,
+    "order": 20,
+    "english": "IPS PLIERS",
+    "category": "플라이어",
+    "logo": "/assets/brands/ips.png",
+    "logoSource": "https://ips-tool.co.jp/wordpress/wp-content/uploads/head_logo_02.png",
+    "aliases": [
+      "아이피에스",
+      "IPS",
+      "IPS PLIERS"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "kovea",
+    "name": "코베아",
+    "published": true,
+    "order": 21,
+    "english": "KOVEA",
+    "category": "토치·가열",
+    "logo": "/assets/brands/kovea.png",
+    "logoSource": "https://www.kovea.co.kr/entwiz/img/logo_color.png",
+    "aliases": [
+      "코베아"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "jitool",
+    "name": "제일타카",
+    "published": true,
+    "order": 22,
+    "english": "JITOOL",
+    "category": "타카·체결",
+    "logo": "/assets/brands/jitool.svg",
+    "logoSource": "https://jitool.com/img/svg/logo.svg",
+    "aliases": [
+      "제일타카"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "kamelo",
+    "name": "카멜로",
+    "published": true,
+    "order": 23,
+    "english": "KameLo",
+    "category": "작업 장갑·보호",
+    "logo": "/assets/brands/kamelo.png",
+    "logoSource": "https://cdn-saas-web-116-108.cdn-nhncommerce.com/cjj11231_godomall_com/data/skin/front/designbook_mytoolsh/img/banner/1bb87d41d15fe27b500a4bfcde01bb0e_77234.png",
+    "aliases": [
+      "카멜로"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "star-m",
+    "name": "스타엠",
+    "english": "STAR-M",
+    "category": "목공 드릴",
+    "published": true,
+    "order": 100,
+    "logo": "/assets/brands/star-m.png",
+    "logoSource": "https://www.starminfo.com/jp/img/logo.png",
+    "aliases": [
+      "스타엠",
+      "STAR-M"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "gyokucho",
+    "name": "교쿠쵸",
+    "english": "GYOKUCHO",
+    "category": "목공 톱",
+    "published": true,
+    "order": 101,
+    "logo": "/assets/brands/gyokucho.png",
+    "logoSource": "https://www.gyokucho.co.jp/wp-content/themes/gyokucho/images/logo.png",
+    "aliases": [
+      "교쿠쵸",
+      "GYOKUCHO"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "z-saw",
+    "name": "제트쏘",
+    "english": "Z-SAW",
+    "category": "목공 톱",
+    "published": true,
+    "order": 102,
+    "logo": "/assets/brands/z-saw.svg",
+    "logoSource": "https://www.z-saw.co.jp/wp-content/themes/z-saw_2026_theme/images/company/logo_z-saw.svg",
+    "aliases": [
+      "제트쏘",
+      "Z-SAW"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "ktc",
+    "name": "KTC",
+    "english": "KTC",
+    "category": "수공구",
+    "published": true,
+    "order": 103,
+    "logo": "/assets/brands/ktc.svg",
+    "logoSource": "https://ktc.jp/assets/images/common/logo.svg",
+    "aliases": [
+      "KTC",
+      "KTC"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "dogyu",
+    "name": "도규",
+    "english": "DOGYU",
+    "category": "작업 수공구",
+    "published": true,
+    "order": 104,
+    "logo": "/assets/brands/dogyu.svg",
+    "logoSource": "https://www.dogyu.jp/wp-content/themes/dogyu/markup/public/images/logo.svg",
+    "aliases": [
+      "도규",
+      "DOGYU"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "little-giant",
+    "name": "리틀자이언트",
+    "english": "LITTLE GIANT",
+    "category": "사다리·작업대",
+    "published": true,
+    "order": 105,
+    "logo": "/assets/brands/little-giant.png",
+    "logoSource": "https://www.littlegiantladders.com/cdn/shop/files/logo-foot_1.png?v=1655319900&width=760",
+    "aliases": [
+      "리틀자이언트",
+      "LITTLE GIANT"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "toughbuilt",
+    "name": "터프빌트",
+    "english": "TOUGHBUILT",
+    "category": "작업 수납·공구",
+    "published": true,
+    "order": 106,
+    "logo": "/assets/brands/toughbuilt.webp",
+    "logoSource": "https://images.squarespace-cdn.com/content/v1/569eb318dc5cb40e1bc88956/1604169562944-DFCPKGGR97125WC0MRHR/Correct+Logo.png?format=1500w",
+    "aliases": [
+      "터프빌트",
+      "TOUGHBUILT"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "chesco",
+    "name": "체스코",
+    "english": "CHESCO",
+    "category": "수공구",
+    "published": true,
+    "order": 107,
+    "logo": "/assets/brands/chesco.webp",
+    "logoSource": "https://www.chesco-tools.com/archive/image/weblogo/logo.webp",
+    "aliases": [
+      "체스코",
+      "CHESCO"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "ch-hanson",
+    "name": "핸슨",
+    "english": "C.H. HANSON",
+    "category": "측정·마킹",
+    "published": true,
+    "order": 108,
+    "logo": "/assets/brands/ch-hanson.png",
+    "logoSource": "https://cdn.featuredcustomers.com/Company.logo_medium/ch-hanson_443346.webp",
+    "aliases": [
+      "핸슨",
+      "C.H. HANSON"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "shapton",
+    "name": "샤프톤",
+    "english": "SHAPTON",
+    "category": "연마·숫돌",
+    "published": true,
+    "order": 109,
+    "logo": "/assets/brands/shapton.png",
+    "logoSource": "https://shapton.co.jp/asset/images/common/shapton_logo.png",
+    "aliases": [
+      "샤프톤",
+      "SHAPTON"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "adler",
+    "name": "아들러",
+    "english": "ADLER",
+    "category": "도끼·수공구",
+    "published": true,
+    "order": 110,
+    "logo": "/assets/brands/adler.png",
+    "logoSource": "https://www.adler1919.eu/cdn/shop/files/Adler_Logo_complete_black_transparent.png?v=1668609288&width=600",
+    "aliases": [
+      "아들러",
+      "ADLER"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "narex",
+    "name": "나렉스",
+    "english": "NAREX BYSTŘICE",
+    "category": "목공 수공구",
+    "published": true,
+    "order": 111,
+    "logo": "/assets/brands/narex.svg",
+    "logoSource": "https://www.mikov.cz/system-images/logo-narex.svg",
+    "aliases": [
+      "나렉스",
+      "NAREX BYSTŘICE"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "unika",
+    "name": "UNIKA",
+    "english": "UNIKA",
+    "logo": "/assets/brands/unika.png",
+    "published": true
+  },
+  {
+    "id": "sola",
+    "name": "SOLA",
+    "english": "SOLA",
+    "logo": "/assets/brands/sola.svg",
+    "published": true
+  },
+  {
+    "id": "anex",
+    "name": "ANEX",
+    "english": "ANEX",
+    "logo": "/assets/brands/anex-mark.svg",
+    "published": true
+  },
+  {
+    "id": "pony-jorgensen",
+    "name": "PONY JORGENSEN",
+    "english": "PONY JORGENSEN",
+    "logo": "/assets/brands/pony-jorgensen.png",
+    "published": true
+  },
+  {
+    "id": "jej-astage",
+    "name": "JEJ ASTAGE",
+    "english": "JEJ ASTAGE",
+    "logo": "/assets/brands/jej-astage.svg",
+    "published": true
+  },
+  {
+    "id": "light-seiki",
+    "name": "LIGHT SEIKI",
+    "english": "LIGHT SEIKI",
+    "logo": "/assets/brands/light-seiki.png",
+    "published": true
+  },
+  {
+    "id": "otos",
+    "name": "OTOS",
+    "english": "OTOS",
+    "logo": "/assets/brands/otos.png",
+    "published": true
+  },
+  {
+    "id": "chikamasa",
+    "name": "CHIKAMASA",
+    "english": "CHIKAMASA",
+    "logo": "/assets/brands/chikamasa-official.png",
+    "published": true
+  },
+  {
+    "id": "wera",
+    "name": "WERA",
+    "english": "WERA",
+    "logo": "/assets/brands/wera.svg",
+    "published": true
+  },
+  {
+    "id": "vessel",
+    "name": "VESSEL",
+    "english": "VESSEL",
+    "logo": "/assets/brands/vessel.svg",
+    "published": true
+  },
+  {
+    "id": "olfa",
+    "name": "OLFA",
+    "english": "OLFA",
+    "logo": "/assets/brands/olfa.png",
+    "published": true
+  },
+  {
+    "id": "engineer",
+    "name": "ENGINEER",
+    "english": "ENGINEER",
+    "logo": "/assets/brands/engineer.png",
+    "published": true
+  },
+  {
+    "id": "edma",
+    "name": "EDMA",
+    "english": "EDMA",
+    "logo": "/assets/brands/edma.svg",
+    "published": true
+  },
+  {
+    "id": "ringstar",
+    "name": "RING STAR",
+    "english": "RING STAR",
+    "logo": "/assets/brands/ringstar.png",
+    "published": true
+  },
+  {
+    "id": "lobster",
+    "name": "LOBSTER",
+    "english": "LOBSTER",
+    "logo": "/assets/brands/lobtex-reference.png",
+    "published": true
+  },
+  {
+    "id": "picus",
+    "name": "PICUS",
+    "english": "PICUS",
+    "logo": "/assets/brands/picus-reference.gif",
+    "published": true
+  },
+  {
+    "id": "stihl",
+    "name": "STIHL",
+    "english": "STIHL",
+    "logo": "/assets/brands/stihl.svg",
+    "published": true
+  },
+  {
+    "id": "3m",
+    "name": "3M",
+    "english": "3M",
+    "logo": "/assets/brands/3m.svg",
+    "published": true
+  },
+  {
+    "id": "dewalt",
+    "name": "DEWALT",
+    "english": "DEWALT",
+    "logo": "/assets/brands/dewalt.webp",
+    "published": true
+  }
+]

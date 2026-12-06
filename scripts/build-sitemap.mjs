@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 const origin='https://worknic.co.kr';
-const base=['/','/about/','/brands/','/catalog/','/supplies/','/consulting/','/contact/','/journal/','/membership/','/pickup/','/privacy/','/public/','/space/','/terms/','/business/'];
+const base=['/','/about/','/brands/','/catalog/','/supplies/','/consulting/','/contact/','/journal/','/letters/','/library/','/membership/','/pickup/','/privacy/','/public/','/space/','/terms/','/business/'];
 const collections=JSON.parse(fs.readFileSync('data/search-routes.json','utf8')).collections;
 const products=JSON.parse(fs.readFileSync('products/routes.json','utf8')).products.map(p=>p.path);
 const routes=[...new Set([...base,...collections,...products])].sort();

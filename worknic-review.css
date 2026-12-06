@@ -101,3 +101,22 @@ body.unified-site main .business-steps>li{color:#272321}
 body.unified-site main :is(.business-form,.portal-main form,.newsletter-fields) :is(input,select,textarea,button){min-height:44px}
 body.unified-site #newsletter label,body.unified-site #newsletter :is(h2,p){color:inherit}
 body.unified-site main:has(.wn-index-entries) .sub-content{box-sizing:border-box;width:100%;max-width:86rem;padding-inline:clamp(1rem,6vw,8rem)}
+
+/* The reference footer supersedes legacy white-footer rules on every redesigned page. */
+body footer.worknic-footer.footer-reference-content {
+  width:100% !important;
+  max-width:none !important;
+  margin:0 !important;
+  padding:clamp(1.9rem,2.7vw,2.8rem) max(4.42vw,1.1rem) clamp(2rem,3vw,3rem) !important;
+  border:0 !important;
+  background:#383838 !important;
+  color:#f3f2ef !important;
+}
+body footer.footer-reference-content :is(.foot-terms a,.imprint p) {font-size:.9rem !important}
+body footer.footer-reference-content .imprint .copyright{font-size:.83rem !important}
+body footer.footer-reference-content a:hover{background:transparent}
+body footer.footer-reference-content .footer-channels{display:none !important}
+@media(max-width:560px){
+  body footer.footer-reference-content .foot-terms a{font-size:.82rem !important}
+  body footer.footer-reference-content .imprint p{font-size:.86rem !important}
+}

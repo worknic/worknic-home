@@ -4,6 +4,7 @@ const D={"B2B 안내 (준비 중)": ["B2B information (coming soon)","B2Bのご�
 D['도구명·브랜드·모델명 검색']=['Search tools, brands or models','工具名・ブランド・型番を検索'];D['브랜드로 찾기']=['Browse by brand','ブランドから探す'];D['검색']=['Search','検索'];
 Object.assign(D, {
   "브랜드 소개":["About", "WORKNICについて"],
+  "상품 브랜드":["Product Brands", "商品ブランド"],
   "공구·자재 검색":["Search tools & supplies", "工具・資材検索"],
   "도구 검색":["Find Tools", "工具検索"],
   "구독 신청":["Subscribe", "購読登録"],

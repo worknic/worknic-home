@@ -224,3 +224,10 @@ body:is(.unified-site,.official-home) :is(main,body.official-home #site>section)
   align-items:center;
   padding-inline:.85rem;
 }
+
+/* Shared header: equal hit areas; no underline or flyout on hover. */
+body:is(.unified-site,.official-home) header.site-header > nav[data-primary] > a {white-space:nowrap; display:inline-flex; align-items:center; justify-content:center; min-height:44px; line-height:1.2; text-decoration:none}
+body:is(.unified-site,.official-home) header.site-header > nav[data-primary] > a:hover {color:#d3b8a5; text-decoration:none}
+body:is(.unified-site,.official-home) header.site-header > nav[data-primary] > a:focus-visible {outline:2px solid #e2c8b5; outline-offset:-3px}
+
+html body:is(.unified-site,.official-home) header.site-header > nav[data-primary] > a {min-height:44px!important}

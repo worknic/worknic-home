@@ -43,8 +43,7 @@ body .wn-foot p.wn-rights-note{color:#b7b4b0;font-size:.77rem;line-height:1.65;m
 .footer-reference-surface{background:#383838;color:#f3f2ef}
 body footer.footer-reference-content{display:block;box-sizing:border-box;width:100%;max-width:none;margin:0;border:0;box-shadow:none;padding:clamp(1.9rem,2.7vw,2.8rem) max(4.42vw,1.1rem) clamp(2rem,3vw,3rem);text-align:left;background:#383838;color:#f3f2ef}
 body footer.footer-reference-content .foot-terms{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.4rem;margin:0 0 1.45rem;padding:0;border:0}
-body footer.footer-reference-content .foot-terms a{display:inline-flex;align-items:center;min-height:36px;color:#f5f3ef;font-size:.92rem;font-weight:550;text-decoration:none}
-body footer.footer-reference-content .foot-terms a:nth-child(2){font-weight:720}
+body footer.footer-reference-content .foot-terms a{display:inline-flex;align-items:center;min-height:36px;color:#f5f3ef;font-size:.92rem;font-weight:400;text-decoration:none}
 body footer.footer-reference-content a:hover{text-decoration:underline;text-underline-offset:.22em}
 body footer.footer-reference-content .foot-terms a:hover{text-decoration:underline}
 body footer.footer-reference-content .imprint{max-width:68rem}
@@ -119,4 +118,109 @@ body footer.footer-reference-content .footer-channels{display:none !important}
 @media(max-width:560px){
   body footer.footer-reference-content .foot-terms a{font-size:.82rem !important}
   body footer.footer-reference-content .imprint p{font-size:.86rem !important}
+}
+
+/* WORKNIC shared secondary CTA: pair the ink and surface so dark-page inheritance cannot wash out labels. */
+body:is(.unified-site,.official-home) :is(main,body.official-home #site>section) :is(a.text-link,a.button.secondary,button.button.secondary):not(:disabled,[aria-disabled="true"]){
+  color:#242423!important;
+  background:#e8eae5;
+  border:1px solid #bfc2b8;
+  border-radius:8px;
+  box-shadow:none;
+  min-height:44px;
+}
+body:is(.unified-site,.official-home) :is(main,body.official-home #site>section) :is(a.text-link,a.button.secondary,button.button.secondary):hover:not(:disabled,[aria-disabled="true"]){
+  color:#242423!important;
+  background:#f8f8f4;
+  border-color:#a5a89c;
+}
+body:is(.unified-site,.official-home) :is(main,body.official-home #site>section) :is(a.text-link,a.button.secondary,button.button.secondary):focus-visible{
+  outline:2px solid #9b432e;
+  outline-offset:3px;
+  box-shadow:0 0 0 2px #f6ede8;
+}
+/* WORKNIC business application only: a contained, legible form over the store photo. */
+body.unified-site main#main.business-main > :is(.business-intro,.business-account-entry,.business-steps,.business-form,.business-after) {
+  box-sizing:border-box;
+  width:100%;
+  max-width:860px;
+  margin-inline:auto;
+}
+body.unified-site main#main.business-main > .business-form {
+  background:#242322;
+  color:#f3efe9;
+  border:1px solid #45413d;
+  border-radius:10px;
+  padding:clamp(1rem,3.4vw,2rem);
+}
+body.unified-site main#main.business-main .business-form h2:first-child {margin-top:0}
+body.unified-site main#main.business-main .business-form :is(h2,label) {color:#f3efe9}
+body.unified-site main#main.business-main .business-form :is(.business-note,.business-status,label > span) {color:#d7d0c7}
+body.unified-site main#main.business-main .business-form .business-status[data-state="error"] {color:#ffb3a6}
+body.unified-site main#main.business-main .business-form .business-status[data-state="success"] {color:#bde0bf}
+body.unified-site main#main.business-main .business-form .business-consent a {
+  color:#f3efe9;
+  text-decoration:underline;
+  text-underline-offset:.22em;
+}
+body.unified-site main#main.business-main .business-form :is(input:not([type="checkbox"]),textarea):not([name="website"]) {
+  min-height:44px;
+  color:#242322;
+  background:#fdfcf9;
+  border-color:#a7a39b;
+  border-radius:6px;
+}
+body.unified-site main#main.business-main .business-form :is(input,textarea)::placeholder {color:#615b53;opacity:1}
+body.unified-site main#main.business-main .business-form :is(input,textarea,button,a):focus-visible {
+  outline:2px solid #f6c4b3;
+  outline-offset:3px;
+}
+@media(max-width:600px) {
+  body.unified-site main#main.business-main .business-form .business-fields {grid-template-columns:minmax(0,1fr)}
+}
+/* Lower application controls and follow-up copy: preserve stages, consent text and links. */
+body.unified-site main#main.business-main .business-form .business-consent {
+  padding:.7rem .85rem;
+  min-height:44px;
+  border:1px solid #59534d;
+  border-radius:6px;
+  background:#302c29;
+}
+body.unified-site main#main.business-main .business-form .business-consent > span {color:#f3efe9}
+body.unified-site main#main.business-main .business-form .business-consent input {
+  margin:.22em 0 0;
+  accent-color:#c66e55;
+}
+body.unified-site main#main.business-main .business-form #business-submit:not(:disabled) {border-color:#91877b}
+body.unified-site main#main.business-main .business-form .business-status {margin-bottom:0}
+body.unified-site main#main.business-main > .business-after {
+  margin-top:1.25rem;
+  padding:clamp(1rem,3.4vw,2rem);
+  border:1px solid #45413d;
+  border-radius:10px;
+  color:#f3efe9;
+  background:#242322;
+}
+body.unified-site main#main.business-main > .business-after h2 {margin:0 0 .75rem;color:#f3efe9}
+body.unified-site main#main.business-main > .business-after p {color:#d7d0c7;max-width:68ch;line-height:1.8}
+/* High-contrast text only on the identified newsletter card and covered-item search. */
+body.unified-site main #newsletter.section.newsletter-section {color:#282623}
+body.unified-site main #newsletter.section.newsletter-section :is(h2,.newsletter-note,label,.newsletter-privacy,.newsletter-privacy a,.newsletter-status) {color:#282623}
+body.unified-site main #newsletter.section.newsletter-section .newsletter-status[data-state="error"] {color:#8c2e22}
+body.unified-site main #newsletter.section.newsletter-section .newsletter-status[data-state="success"] {color:#2e5c35}
+body.unified-site main #newsletter.section.newsletter-section .newsletter-privacy a {text-decoration:underline;text-underline-offset:.22em}
+body.unified-site main form#search[role="search"] label[for="query"] {color:#f3efe9}
+
+/* Keep the privacy notice independently identifiable at regular text weight. */
+body footer.footer-reference-content .foot-terms a[href="/privacy/"] {
+  color:#fff;
+  text-decoration:underline!important;
+  text-decoration-thickness:1px;
+  text-underline-offset:.24em;
+}
+/* Secondary links need a real sized box even when their older rule is inline. */
+body:is(.unified-site,.official-home) :is(main,body.official-home #site>section) a.text-link:not([aria-disabled="true"]){
+  display:inline-flex;
+  align-items:center;
+  padding-inline:.85rem;
 }

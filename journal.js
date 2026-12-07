@@ -13,7 +13,7 @@ for(const section of document.querySelectorAll('[data-journal]')){
   const time=document.createElement('time');time.dateTime=date.toISOString();time.textContent=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
   const h3=document.createElement('h3');const link=document.createElement('a');link.href=url.href;link.textContent=title;h3.append(link);
   const excerpt=document.createElement('p');excerpt.textContent=plain(post.excerpt?.rendered).slice(0,180);
-  const more=document.createElement('a');more.className='text-link';more.href=url.href;more.textContent='더보기';more.setAttribute('aria-label',title+' 더보기');
+  const more=document.createElement('a');more.className='text-link';more.href=url.href;more.textContent='VIEW MORE';more.classList.add('wn-view-more');more.setAttribute('aria-label',title+' 더보기');
   article.append(time,h3,excerpt,more);return article;
  }
  async function refresh(){

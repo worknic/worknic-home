@@ -231,3 +231,76 @@ body:is(.unified-site,.official-home) header.site-header > nav[data-primary] > a
 body:is(.unified-site,.official-home) header.site-header > nav[data-primary] > a:focus-visible {outline:2px solid #e2c8b5; outline-offset:-3px}
 
 html body:is(.unified-site,.official-home) header.site-header > nav[data-primary] > a {min-height:44px!important}
+
+
+/* Shared presentation only: keep existing menu labels for assistive technology. */
+html body header.site-header .home-menu>summary[aria-label]{font-size:0!important;line-height:0!important;min-width:36px;min-height:44px;list-style:none;border:0!important;box-shadow:none!important;text-decoration:none!important}
+html body header.site-header .home-menu>summary::-webkit-details-marker{display:none}
+html body header.site-header .home-menu>summary::marker{content:""}
+html body header.site-header .home-menu>summary .menu-bars{display:none!important}
+html body header.site-header .home-menu>summary::before{content:"";display:block;flex:none;width:19px;height:14px;background:linear-gradient(currentColor,currentColor) center top/100% 1.5px,linear-gradient(currentColor,currentColor) center/100% 1.5px,linear-gradient(currentColor,currentColor) center bottom/100% 1.5px;background-repeat:no-repeat}
+html body header.site-header :is(nav[data-primary],.home-menu nav) a{border-bottom:0!important;box-shadow:none!important;text-decoration:none!important}
+html body header.site-header :is(nav[data-primary],.home-menu nav) a::after{display:none!important}
+html body header.site-header :is(nav[data-primary],.home-menu nav) a:is(:hover,:focus-visible),html body header.site-header .home-menu>summary:is(:hover,:focus-visible){color:#efd0bb!important}
+html body header.site-header .home-menu nav{border:0!important}
+html body:is(.unified-site,.official-home) #home-tool-search{box-sizing:border-box;width:min(570px,calc(100vw - 32px));max-width:none;padding:clamp(20px,5vw,36px);background:#242221f5;color:#f6f0ea;border:0!important;border-radius:8px;box-shadow:0 20px 65px #0008}
+html body #home-tool-search::backdrop{background:#10101080;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+html body #home-tool-search .home-search-title{margin:0 0 22px}
+html body #home-tool-search .home-search-title h2{color:#f6f0ea;font-size:clamp(1.2rem,4vw,1.5rem);font-weight:500}
+html body #home-tool-search .home-search-title>button{color:#e0d6cd;min-height:44px}
+html body #home-tool-search form label{display:block;color:#c6bbb3}
+html body #home-tool-search form>div{gap:8px;border:0!important;padding:0;margin-top:7px}
+html body #home-tool-search form input{padding:10px 12px;min-height:44px;background:#161514;color:#f7f2ec;border:0!important;border-radius:4px}
+html body #home-tool-search form input::placeholder{color:#bdb1a8}
+html body #home-tool-search form button{min-height:44px;flex:none;padding:9px 16px;background:#ded1c4;color:#201b18;border:0!important;border-radius:4px}
+html body #home-tool-search :is(button,input):focus-visible{outline:2px solid #d9ac91;outline-offset:2px}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){html body #home-tool-search::backdrop{background:#101010bb}}
+/* Match the official shell while preserving B2B routes and operating-status behavior. */
+html body.business-portal,html body.business-portal .panel{background:#151413!important;color:#f4eee7}
+html body.business-portal .portal-main{width:min(860px,calc(100% - 40px))!important;margin:auto!important;padding:clamp(44px,7vw,94px) 0 clamp(56px,8vw,112px)!important;background:transparent!important;color:#f4eee7}
+.business-portal .portal-main :is(h1,h2,strong){color:#f4eee7}
+.business-portal .portal-intro{margin-bottom:24px}
+.business-portal .portal-intro h1{font-size:clamp(2.1rem,5.2vw,3.65rem);line-height:1.18;font-weight:520;letter-spacing:-.05em;margin:12px 0 18px}
+.business-portal .portal-main p{color:#d1c6bd}
+.business-portal .portal-intro .eyebrow{color:#d9b19a;letter-spacing:.11em;font-size:.77rem}
+.business-portal .portal-status{background:#24201d!important;padding:13px 17px;font-size:.86rem;margin:0 0 30px}
+.business-portal .portal-actions{gap:clamp(22px,4vw,42px);margin:0 0 clamp(52px,7vw,84px)}
+.business-portal .portal-main :is(.portal-card,.portal-help){background:transparent!important;padding:0}
+.business-portal .portal-selected{background:#24201d!important}
+.business-portal .portal-card h2,.business-portal .portal-flow h2,.business-portal .portal-help h2{font-size:1.13rem}
+.business-portal .portal-card{gap:10px}
+.business-portal .portal-card p{font-size:.9rem}
+.business-portal .portal-main a.button{background:transparent!important;color:#ebd8ca!important;border:0!important;box-shadow:none!important;text-decoration:none!important;border-radius:3px;padding:0!important;min-height:44px;display:inline-flex;align-items:center;align-self:flex-start}
+.business-portal .portal-main :is([data-portal-target=account],.portal-help a[href="/business/"]).button{padding:0 14px!important;background:#302823!important;color:#f6ebdf!important}
+.business-portal .portal-main a.button:hover{color:#fff!important;background:#312823!important}
+.business-portal .portal-main a:focus-visible{outline:2px solid #d9ac91;outline-offset:3px}
+.business-portal .portal-flow li::before{color:#c5a891}
+@media(max-width:700px){.business-portal .portal-main{padding-top:37px!important}.business-portal .portal-actions{gap:26px}.business-portal .portal-card{gap:5px}.business-portal .portal-intro p br{display:none}}
+#book .book-copy :is(summary,.scene-text-link){border:0!important;text-decoration:none!important;box-shadow:none!important}
+#book .book-copy summary{width:max-content;max-width:100%;padding:.55rem .8rem;background:#1c1a19bf;border-radius:3px}
+#book .book-copy .scene-text-link:hover{color:#f2c5a9}
+#book .book-copy :is(summary,.scene-text-link):focus-visible{outline:2px solid #eac4ad;outline-offset:3px}
+html body :is(.journal-card a.text-link,a.text-link[aria-label$=" 더보기"],.product-more){background:#282421!important;color:#f0e7dd!important;border:1px solid #65554a!important;border-radius:4px;text-decoration:none!important;box-shadow:none!important}
+html body :is(.journal-card a.text-link,a.text-link[aria-label$=" 더보기"],.product-more):hover{background:#3d332a!important;color:#fff6ef!important}
+/* Explicit ink color: the dark-shell stylesheet also sets WebKit text fill. */
+html body :is(.wn-view-more,.product-more,.journal-card a.text-link,a.text-link[aria-label$=" 더보기"]){
+ color:#faf4eb!important;-webkit-text-fill-color:#faf4eb!important;
+ background:#282421!important;border:1px solid #78675a!important;
+ opacity:1!important;font-size:14px!important;font-weight:600!important;
+ text-decoration:none!important;letter-spacing:.045em;
+}
+html body :is(.wn-view-more,.product-more,.journal-card a.text-link,a.text-link[aria-label$=" 더보기"]):is(:hover,:focus-visible){
+ color:#fff6ed!important;-webkit-text-fill-color:#fff6ed!important;background:#3d332a!important;
+}
+html body:is(.unified-site,.official-home) :is(main,body.official-home #site>section) :is(a.text-link.wn-view-more,a.text-link[aria-label$=" 더보기"],.product-more,button.wn-view-more):not(:disabled,[aria-disabled="true"]){
+ color:#faf4eb!important;-webkit-text-fill-color:#faf4eb!important;background:#282421!important;
+}
+html body:is(.unified-site,.official-home) :is(main,body.official-home #site>section) :is(a.text-link.wn-view-more,a.text-link[aria-label$=" 더보기"],.product-more,button.wn-view-more):is(:hover,:focus-visible):not(:disabled,[aria-disabled="true"]){
+ color:#fff6ed!important;-webkit-text-fill-color:#fff6ed!important;background:#3d332a!important;
+}
+html body:is(.unified-site,.official-home) main :is(a.wn-view-more,button.wn-view-more,summary.wn-view-more,span.product-more.wn-view-more){
+ color:#faf4eb!important;-webkit-text-fill-color:#faf4eb!important;background:#282421!important;
+}
+html body:is(.unified-site,.official-home) main :is(a.wn-view-more,button.wn-view-more,summary.wn-view-more,span.product-more.wn-view-more):is(:hover,:focus-visible){
+ color:#fff6ed!important;-webkit-text-fill-color:#fff6ed!important;background:#3d332a!important;
+}

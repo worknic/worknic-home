@@ -25,3 +25,23 @@ body.unified-site:has(.wn-brand-main) header.site-header :is(a,.home-menu>summar
 body.unified-site:has(.wn-brand-main) header.site-header :is(a,.home-menu>summary,.tool-nav-group>button):is(:hover,:focus-visible){color:#f0c1a7!important}
 body.unified-site:has(.wn-brand-main) header.site-header .menu-bars>span{background:#f8f4ed!important}
 body.unified-site:has(.wn-brand-main) header.site-header :is(.home-menu nav,.tool-nav-panel){background:#181818!important;border-color:#42403d!important;color:#f8f4ed!important}
+
+/* WORKNIC brand directory only: a quiet photo layer behind the early scroll. */
+.wn-brand-main--directory{position:relative;isolation:isolate;overflow:clip}
+.wn-brand-main--directory .wn-brand-column{position:relative;z-index:1}
+.wn-brand-scene{position:absolute;z-index:0;inset:0 0 auto;height:165vh;height:165svh;pointer-events:none}
+.wn-brand-scene__sticky{position:sticky;top:0;width:min(73%,64rem);height:82vh;height:82svh;max-height:790px;margin-left:auto;isolation:isolate;overflow:hidden}
+.wn-brand-scene__sticky img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 48%;filter:saturate(.69) brightness(.78)}
+.wn-brand-scene__sticky::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(0deg,#141414 1%,rgba(20,20,20,.60) 14%,rgba(20,20,20,.13) 50%,transparent 70%),
+  linear-gradient(90deg,#141414 1%,rgba(20,20,20,.92) 19%,rgba(20,20,20,.48) 42%,rgba(20,20,20,.13) 72%,rgba(20,20,20,.19) 88%,#141414 100%)}
+.wn-brand-main--directory :is(.wn-brand-list a,.wn-brand-head h1,.wn-brand-head p,.wn-brand-nav a){text-shadow:0 1px 7px #141414}
+@media(max-width:700px){
+  .wn-brand-scene{height:125vh;height:125svh}
+  .wn-brand-scene__sticky{width:100%;height:67vh;height:67svh;max-height:620px}
+  .wn-brand-scene__sticky img{object-position:50% 49%;filter:saturate(.67) brightness(.74)}
+  .wn-brand-scene__sticky::after{background:
+    linear-gradient(0deg,#141414 1%,rgba(20,20,20,.60) 15%,transparent 47%,rgba(20,20,20,.38) 77%,rgba(20,20,20,.7) 100%),
+    linear-gradient(90deg,rgba(20,20,20,.9) 0%,rgba(20,20,20,.57) 49%,rgba(20,20,20,.18) 85%,rgba(20,20,20,.72) 100%)}
+}
+@media(prefers-reduced-motion:reduce){.wn-brand-scene__sticky{position:relative}}

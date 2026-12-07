@@ -9,3 +9,26 @@ const menu=header.querySelector('.home-menu');document.addEventListener('click',
 
 // Compact mobile categories without changing the product classification or filters.
 (()=>{const root=document.querySelector('#catalog-categories');if(root&&!root.closest('details')){const details=document.createElement('details'),summary=document.createElement('summary');details.className='catalog-category-disclosure';summary.textContent='제품 분류 보기';root.before(details);details.append(summary,root);const mq=matchMedia('(max-width:800px)');const sync=()=>details.open=!mq.matches;sync();mq.addEventListener('change',sync);}const menu=document.querySelector('.site-header .home-menu');if(menu){document.addEventListener('click',e=>{if(!menu.contains(e.target)||e.target.closest('nav a'))menu.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}})}})();
+
+// Keep original link destinations and accessible descriptions; normalize only generic CTAs.
+(()=>{'use strict';
+ const ids='a,button,summary,span.product-more';
+ const old=/^\s*(?:품목\s+)?더\s*보기\s*(\([^)]*\))?\s*$/;
+ function apply(el){
+  if(el.childElementCount)return;
+  const text=el.textContent;
+  const match=old.exec(text);
+  if(match){el.textContent='VIEW MORE'+(match[1]?' '+match[1]:'');el.classList.add('wn-view-more');}
+  else if(text.trim()==='VIEW MORE')el.classList.add('wn-view-more');
+ }
+ function scan(root){
+  if(root.nodeType===3){if(root.parentElement?.matches(ids))apply(root.parentElement);return;}
+  if(root.nodeType!==1)return;
+  if(root.matches(ids))apply(root);
+  root.querySelectorAll(ids).forEach(apply);
+ }
+ document.querySelectorAll('main').forEach(main=>{
+  scan(main);
+  new MutationObserver(changes=>changes.forEach(c=>{if(c.target.nodeType===1&&c.target.matches(ids))apply(c.target);c.addedNodes.forEach(scan);})).observe(main,{childList:true,subtree:true,characterData:true});
+ });
+})();
